@@ -1,0 +1,19 @@
+# panelControl
+initgit
+add
+README.mdgit
+commit
+-m
+first commit
+git
+branch
+-M
+maingit
+remote
+add
+origin
+https://github.com/OctavioM11/panelControl.gitgit
+push
+-u
+origin
+main
